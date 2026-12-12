@@ -10,16 +10,17 @@
 
 ## 旅伴與 Agent 如何修改
 
-這是透過 Agent 操作、以 Git 留下歷史的共同編輯網站。協作者的 Agent 直接更新 `main`，GitHub Pages 隨後自動發布，不需要 Pull Request 或人工合併。
+這是透過 Agent 操作、以 Git 留下歷史的共同編輯網站。協作者的 Agent 可直接更新 `main`，不需要 Pull Request。依 2026/12/12 最新規則，討論時先更新本地，使用者明確說「部署」時才推送並發布。
 
 1. 儲存庫擁有者邀請旅伴的 GitHub 帳號成為協作者；旅伴接受一次邀請。
 2. 每位旅伴讓自己的 Agent 使用各自的 GitHub 帳號登入，讀取此儲存庫及 `AGENTS.md`。
-3. 旅伴口頭或文字交代修改，Agent 同步最新 `main`、修改 `index.html`、檢查並提交，再推送 `main`。
-4. Agent 確認網站部署成功後回報。大家繼續使用同一個公開網址。
+3. 旅伴口頭或文字交代修改，Agent 同步最新 `main`、修改本地 `index.html` 並檢查；此時不推送。
+4. 旅伴明確說「部署」後，Agent 提交並推送 `main`。
+5. Agent 確認網站部署成功後回報。大家繼續使用同一個公開網址。
 
 可以直接對你的 Agent 說：
 
-> 請更新 https://github.com/jeffery5bai/japan-winter-trip-2026 的日本行程。先讀 AGENTS.md、取得最新 main，完成我說的修改後直接 commit 並 push main，等待 GitHub Pages 發布成功，再把網站連結給我。
+> 請更新 https://github.com/jeffery5bai/japan-winter-trip-2026 的日本行程。先讀 AGENTS.md、取得最新 main，完成我說的修改後先留在本地，直到我說「部署」才 commit 並 push main，確認 GitHub Pages 發布成功後再回報。
 
 公開儲存庫本身不會授予寫入權限；旅伴需先接受協作者邀請。各自使用自己的帳號，不共用憑證。
 
