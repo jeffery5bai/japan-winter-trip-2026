@@ -1,0 +1,15 @@
+# Local planning notes, previous copies, and temporary previews
+work/
+outputs/
+japan-winter-trip.html
+.DS_Store
+__pycache__/
+*.pyc
+
+# Local tools and credentials are not part of the website
+.codex/
+.agents/
+.aws/
+.env
+.env.*
+!.env.example
