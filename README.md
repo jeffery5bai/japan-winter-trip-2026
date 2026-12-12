@@ -10,12 +10,24 @@
 
 ## 旅伴與 Agent 如何修改
 
-1. 將此儲存庫交給你的 Agent，先閱讀 `AGENTS.md`。
-2. 沒有寫入權限時，先 Fork，於自己的分支更新 `index.html`，再對這個儲存庫開 Pull Request。
-3. 有協作者權限時，可以在此儲存庫建立分支並開 Pull Request。
-4. 由網站擁有者確認並合併到 `main`；GitHub Pages 會自動部署同一個公開網址。
+這是透過 Agent 操作、以 Git 留下歷史的共同編輯網站。協作者的 Agent 直接更新 `main`，GitHub Pages 隨後自動發布，不需要 Pull Request 或人工合併。
 
-公開儲存庫不會自動授予訪客直接推送或合併的權限。協作者由儲存庫擁有者另外邀請。
+1. 儲存庫擁有者邀請旅伴的 GitHub 帳號成為協作者；旅伴接受一次邀請。
+2. 每位旅伴讓自己的 Agent 使用各自的 GitHub 帳號登入，讀取此儲存庫及 `AGENTS.md`。
+3. 旅伴口頭或文字交代修改，Agent 同步最新 `main`、修改 `index.html`、檢查並提交，再推送 `main`。
+4. Agent 確認網站部署成功後回報。大家繼續使用同一個公開網址。
+
+可以直接對你的 Agent 說：
+
+> 請更新 https://github.com/jeffery5bai/japan-winter-trip-2026 的日本行程。先讀 AGENTS.md、取得最新 main，完成我說的修改後直接 commit 並 push main，等待 GitHub Pages 發布成功，再把網站連結給我。
+
+公開儲存庫本身不會授予寫入權限；旅伴需先接受協作者邀請。各自使用自己的帳號，不共用憑證。
+
+### 多位 Agent 同時更新
+
+每次從最新版開始，推送前再次同步遠端。若其他人已更新，先保留雙方內容再推送，禁止以強制推送覆蓋他人的 commit。同一段資料出現互相矛盾的行程時，向提出修改的人釐清。
+
+需要回復舊內容時，用新的回復 commit 保留歷史。
 
 ## 更新內容時
 
